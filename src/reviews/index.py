@@ -1,2 +1,2 @@
 def recent():
-    return []
+    return ["pending"]
